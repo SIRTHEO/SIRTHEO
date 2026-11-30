@@ -10,16 +10,6 @@ results you can measure, a stop button that works.
 
 [LinkedIn](https://linkedin.com/in/matteodimattia)
 
-## Ship's log · what I'm building
-
-**[sailor](https://github.com/SIRTHEO/sailor)** · Rust · work in progress<br>
-Makes the command-line coding agents you already use work together, inside
-flows you can read, measure and stop.
-
-<!-- log:start -->
-> **Latest log entry** · Sep 30, 2026 · [Merge pull request #171 from SIRTHEO/work/the-version-answers-to-its-flag](https://github.com/SIRTHEO/sailor/commit/46213f31e736b25370c31375bfe73da02ffbb82c)
-<!-- log:end -->
-
 ## Bearings · how I work
 
 - **Measure before deciding.** A number beats an opinion. Two identical numbers
